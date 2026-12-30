@@ -1,0 +1,8 @@
+# Build output kernel (O=out)
+/out/
+
+# Template AnyKernel3 + payload lokal (hasil ekstrak zip / hasil build)
+/TEMPLATE/
+
+# Zip installer lokal di root repo
+/*.zip
